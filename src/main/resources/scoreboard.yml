@@ -1,0 +1,15 @@
+enabled: true
+update-interval-ticks: 20
+title: '&6&lHAVEN SMP'
+lines:
+  - '&8 '
+  - '&7▪ &fRank: %rank%'
+  - '&7▪ &fMoney: &a$%balance_compact%'
+  - '&7▪ &fShards: &d%shards_compact%'
+  - '&7▪ &fK/D: &a%kills% &8/ &c%deaths%'
+  - '&7▪ &fPlaytime: &b%playtime%'
+  - '&7▪ &fTeam: %team%'
+  - '&8  '
+  - '&7▪ &fOnline: &e%online%'
+  - '&8   '
+  - '&e&lhavens.mcshost.com'
